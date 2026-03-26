@@ -1,0 +1,849 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Variaveis */
+:root {
+    --fonte-titulo: "Poppins", serif;
+    --fonte-texto: "Roboto", serif;
+    --cor-verde: #1F7A63;
+    --cor-azul: #1C4E80;
+    --cor-branco: #FFFFFF;
+    --cor-cinza: #c1c2c3;
+    --cor-preto: #000;
+
+    --azul: #1C4E80;
+    --azul-dark: #133a61;
+    --azul-light: #2a6db5;
+    --verde: #2e8b57;
+    --verde-light: #3aaa6a;
+    --cinza-bg: #f4f7fb;
+    --cinza-card: #eef2f8;
+    --texto: #2d2d2d;
+    --branco: #ffffff;
+}
+
+/* Fim Variaveis */
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: var(--fonte-principal);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: 'Poppins', sans-serif;
+}
+
+@keyframes pulse-whatsapp{
+    0%{
+        box-shadow: 0 0 0 0 #1C4E80;
+    }
+    40%{
+        background-color: #1F7A63;
+    }
+    70%{
+        box-shadow: 0 0 0 25px rgba(92, 168, 44, 0);
+    }
+    100%{
+        box-shadow: rgba(92, 168, 44, 0);
+    }
+    
+}
+
+.section-label {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--azul);
+    background: rgba(28, 78, 128, .1);
+    padding: .3rem .85rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+}
+
+/* Header */
+.header-top-fixo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    /* Garante que o cabeçalho fique sobre outros elementos */
+    background-color: var(--cor-branco);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+.header-top-fixo .nav-link {
+    color: var(--cor-azul);
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.header-top-fixo .nav-link:hover {
+    color: var(--cor-branco);
+    background-color: var(--cor-verde);
+}
+
+.header-top-fixo .btn-fazer-contato {
+    text-decoration: none;
+    background-color: var(--cor-azul);
+    color: var(--cor-branco);
+    transition: all 0.3s ease;
+    animation: pulse-whatsapp 1.5s infinite;
+}
+
+.header-top-fixo .btn-fazer-contato:hover {
+    text-decoration: none;
+    background-color: var(--cor-verde);
+    color: var(--cor-branco);
+}
+
+/* Fim Header */
+
+/* Sessão Inicial */
+#sessao-inicial {
+    background-image: url('../img/bg-banenrinicial.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: var(--cor-branco);
+}
+
+#sessao-inicial h1 {
+    font-family: var(--fonte-titulo);
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.txt-sessao-inicial {
+    font-family: var(--fonte-texto);
+    font-size: 1.5rem;
+}
+
+@media (min-width: 1600px) {
+    .txt-sessao-inicial {
+        font-size: 1.7rem;
+    }
+
+    #sessao-inicial h1 {
+        font-size: 4.5rem;
+    }
+
+    .content-btn-sessao-inicial a {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 900px) {
+    #sessao-inicial h1 {
+        font-family: var(--fonte-titulo);
+        font-size: 3rem;
+        font-weight: 700;
+    }
+
+    #sessao-inicial {
+        height: 80vh;
+    }
+}
+
+.btn-sessao-inicial-entre-contato {
+    text-decoration: none;
+    background-color: var(--cor-verde);
+    color: var(--cor-branco);
+    transition: all 0.3s ease;
+}
+
+.btn-sessao-inicial-entre-contato:hover {
+    background-color: var(--cor-branco);
+    color: var(--cor-preto);
+}
+
+.btn-sessao-inicial-assista-podcast {
+    text-decoration: none;
+    background-color: transparent;
+    color: var(--cor-branco);
+    transition: all 0.3s ease;
+    border: #FFFFFF 1px solid;
+}
+
+.btn-sessao-inicial-assista-podcast:hover {
+    background-color: var(--cor-branco);
+    color: var(--cor-preto);
+}
+
+/* Fim Sessão Inicial */
+
+/* Sessão Serviços */
+#servicos {
+    background-color: var(--cinza-bg);
+}
+
+.content-titulo-servicos h2 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 800;
+    color: var(--cor-azul);
+    margin-bottom: 1rem;
+    font-family: var(--fonte-titulo);
+}
+
+.content-titulo-servicos p {
+    font-family: var(--fonte-texto);
+    color: #555;
+    font-size: 1rem;
+}
+
+.card-servicos {
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+}
+
+.card-servicos h5 {
+    font-family: var(--fonte-titulo);
+    font-weight: 800;
+}
+
+.card-servicos p {
+    color: #555;
+    font-family: var(--fonte-texto);
+}
+
+.btn-servicos {
+    text-decoration: none;
+    color: var(--cor-branco);
+    background-color: var(--cor-verde);
+    transition: 0.3s;
+}
+
+.btn-servicos:hover {
+    color: var(--cor-branco);
+    background-color: var(--cor-verde);
+}
+
+/* Fim Sessão Serviços */
+
+/* Sessão Diferenciais */
+.diferenciais {
+    padding: 80px 0;
+}
+
+.cor-verde-txt {
+    color: var(--verde);
+}
+
+.content-diferenciais h2 {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 800;
+    color: var(--cor-azul);
+    margin-bottom: 1rem;
+    font-family: var(--fonte-titulo);
+}
+
+.content-diferenciais p {
+    font-family: var(--fonte-texto);
+    margin-bottom: 20px;
+}
+
+.content-diferenciais ul {
+    list-style: none;
+    padding: 0;
+}
+
+.content-diferenciais li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.btn-diferenciais {
+    text-decoration: none;
+    color: var(--cor-branco);
+    background-color: var(--cor-azul);
+    transition: 0.3s;
+    animation: pulse-whatsapp 1.5s infinite;
+}
+
+.btn-diferenciais:hover {
+    color: var(--cor-branco);
+    background-color: var(--cor-verde);
+}
+
+.image-diferenciais {
+    flex: 1;
+    height: 400px;
+
+    background: linear-gradient(rgba(28, 78, 128, 0.2),
+            rgba(28, 78, 128, 0.2)),
+        url('../img/img-sobre.png');
+
+    background-size: cover;
+    background-position: center;
+
+    border-radius: 12px;
+}
+
+/* Fim Sessão Diferenciais */
+
+
+#area-atuacao {
+    background: var(--cinza-bg);
+    padding: 90px 0 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+#area-atuacao::before {
+    content: '';
+    position: absolute;
+    top: -80px;
+    right: -80px;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: rgba(28, 78, 128, .06);
+    pointer-events: none;
+}
+
+.mapa-container {
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 40px rgba(28, 78, 128, .18);
+    border: 3px solid rgba(28, 78, 128, .12);
+}
+
+#mapa-leaflet {
+    width: 100%;
+    height: 380px;
+    display: block;
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: 12px !important;
+    box-shadow: 0 6px 24px rgba(28, 78, 128, .22) !important;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.leaflet-popup-tip {
+    background: #fff !important;
+}
+
+.popup-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: .95rem;
+    color: #1C4E80;
+    margin-bottom: .2rem;
+}
+
+.popup-sub {
+    font-size: .8rem;
+    color: #666;
+}
+
+.cidades-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .55rem;
+}
+
+.cidade-badge {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    background: #fff;
+    border: 1.5px solid rgba(28, 78, 128, .14);
+    border-radius: 10px;
+    padding: .55rem .9rem;
+    font-size: .88rem;
+    font-weight: 600;
+    color: var(--azul);
+    transition: all .25s ease;
+}
+
+.cidade-badge:hover {
+    background: var(--azul);
+    color: #fff;
+    border-color: var(--azul);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(28, 78, 128, .22);
+}
+
+.cidade-badge i {
+    font-size: 1rem;
+    color: var(--verde);
+    transition: color .25s;
+}
+
+.cidade-badge:hover i {
+    color: #fff;
+}
+
+
+
+
+
+
+
+
+/* ════════════════════════════════════════
+       SEÇÃO 6 – PROVA SOCIAL
+    ════════════════════════════════════════ */
+#prova-social {
+    background: var(--azul);
+    padding: 90px 0 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+#prova-social::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 20% 50%, rgba(255, 255, 255, .06) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(46, 139, 87, .15) 0%, transparent 55%);
+    pointer-events: none;
+}
+
+/* Contadores */
+.stat-card {
+    background: rgba(255, 255, 255, .08);
+    border: 1.5px solid rgba(255, 255, 255, .15);
+    border-radius: 18px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: all .3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--verde), var(--verde-light));
+    border-radius: 0 0 18px 18px;
+}
+
+.stat-card:hover {
+    background: rgba(255, 255, 255, .14);
+    transform: translateY(-6px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, .25);
+}
+
+.stat-number {
+    font-family: 'Poppins', sans-serif;
+    font-size: 3.2rem;
+    font-weight: 800;
+    color: #fff;
+    line-height: 1;
+}
+
+.stat-plus {
+    color: var(--verde-light);
+}
+
+.stat-label {
+    font-size: .88rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, .72);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    margin-top: .5rem;
+}
+
+/* Depoimentos */
+.depo-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 2rem;
+    position: relative;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, .12);
+    transition: transform .3s ease;
+    height: 100%;
+}
+
+.depo-card:hover {
+    transform: translateY(-5px);
+}
+
+.depo-card::before {
+    content: '\201C';
+    font-family: 'Poppins', serif;
+    font-size: 5rem;
+    line-height: 1;
+    color: rgba(28, 78, 128, .12);
+    position: absolute;
+    top: .5rem;
+    left: 1.2rem;
+}
+
+.depo-texto {
+    font-size: .95rem;
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 1.2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.depo-autor {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+}
+
+.depo-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--azul);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #fff;
+    flex-shrink: 0;
+}
+
+.depo-nome {
+    font-weight: 700;
+    font-size: .92rem;
+    color: var(--azul);
+}
+
+.depo-local {
+    font-size: .78rem;
+    color: #888;
+}
+
+.stars {
+    color: #f4b400;
+    font-size: .88rem;
+}
+
+/* ════════════════════════════════════════
+       SEÇÃO 7 – CTA FORTE
+    ════════════════════════════════════════ */
+#cta-forte {
+    background: #fff;
+    padding: 90px 0 80px;
+}
+
+.cta-box {
+    background: linear-gradient(135deg, var(--azul) 0%, var(--azul-light) 100%);
+    border-radius: 24px;
+    padding: 70px 50px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.cta-box::before {
+    content: '';
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .06);
+}
+
+.cta-box::after {
+    content: '';
+    position: absolute;
+    bottom: -40px;
+    left: -40px;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: rgba(46, 139, 87, .15);
+}
+
+.cta-urgente {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    background: rgba(255, 255, 255, .15);
+    border: 1.5px solid rgba(255, 255, 255, .3);
+    color: #fff;
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    padding: .4rem 1rem;
+    border-radius: 50px;
+    margin-bottom: 1.5rem;
+}
+
+.cta-urgente i {
+    font-size: 1rem;
+    animation: pulse-icon 1.5s infinite;
+}
+
+@keyframes pulse-icon {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+.cta-title {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.cta-sub {
+    color: rgba(255, 255, 255, .82);
+    font-size: 1.1rem;
+    margin-bottom: 2.4rem;
+    position: relative;
+    z-index: 1;
+}
+
+.btn-whatsapp-cta {
+    background: #25d366;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 1rem 2.2rem;
+    border-radius: 50px;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    text-decoration: none;
+    transition: all .25s ease;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 8px 28px rgba(37, 211, 102, .4);
+}
+
+.btn-whatsapp-cta:hover {
+    background: #1fba58;
+    color: #fff;
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 12px 36px rgba(37, 211, 102, .55);
+}
+
+.btn-ligar-cta {
+    background: rgba(255, 255, 255, .15);
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    border: 2px solid rgba(255, 255, 255, .5);
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    text-decoration: none;
+    transition: all .25s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.btn-ligar-cta:hover {
+    background: rgba(255, 255, 255, .28);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.cta-horario {
+    color: rgba(255, 255, 255, .55);
+    font-size: .82rem;
+    margin-top: 1.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* ════════════════════════════════════════
+       SEÇÃO 8 – RODAPÉ
+    ════════════════════════════════════════ */
+#rodape {
+    background: var(--azul-dark);
+    padding: 70px 0 0;
+}
+
+.footer-logo-text {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 1.6rem;
+    color: #fff;
+}
+
+.footer-logo-text span {
+    color: var(--verde-light);
+}
+
+.footer-desc {
+    color: rgba(255, 255, 255, .6);
+    font-size: .9rem;
+    line-height: 1.7;
+    margin-top: .7rem;
+}
+
+.footer-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: .95rem;
+    color: #fff;
+    letter-spacing: .04em;
+    margin-bottom: 1.2rem;
+    padding-bottom: .6rem;
+    border-bottom: 2px solid rgba(255, 255, 255, .12);
+}
+
+.footer-link {
+    display: flex;
+    align-items: flex-start;
+    gap: .65rem;
+    color: rgba(255, 255, 255, .65);
+    font-size: .88rem;
+    text-decoration: none;
+    margin-bottom: .8rem;
+    transition: color .2s;
+}
+
+.footer-link i {
+    color: var(--verde-light);
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: .1rem;
+}
+
+.footer-link:hover {
+    color: #fff;
+}
+
+.footer-cidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    margin-top: .3rem;
+}
+
+.footer-cidade {
+    background: rgba(255, 255, 255, .08);
+    border: 1px solid rgba(255, 255, 255, .12);
+    color: rgba(255, 255, 255, .7);
+    font-size: .78rem;
+    padding: .25rem .7rem;
+    border-radius: 50px;
+}
+
+.social-icons {
+    display: flex;
+    gap: .75rem;
+    margin-top: .5rem;
+}
+
+.social-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .1);
+    border: 1.5px solid rgba(255, 255, 255, .18);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: all .25s ease;
+}
+
+.social-btn:hover {
+    background: var(--verde);
+    border-color: var(--verde);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    background: rgba(0, 0, 0, .2);
+    margin-top: 50px;
+    padding: 1.2rem 0;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: rgba(255, 255, 255, .35);
+    font-size: .8rem;
+    margin: 0;
+}
+
+/* ─── WhatsApp flutuante ─── */
+.whatsapp-float {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 62px;
+    height: 62px;
+    background: #25d366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.9rem;
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0 8px 28px rgba(37, 211, 102, .5);
+    z-index: 999;
+    animation: float-bounce 3s ease-in-out infinite;
+}
+
+@keyframes float-bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .cta-box {
+        padding: 50px 28px;
+    }
+
+    .cidades-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stat-number {
+        font-size: 2.4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .cidades-grid {
+        grid-template-columns: 1fr;
+    }
+}
