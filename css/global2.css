@@ -348,6 +348,10 @@ h5 {
     padding: 70px 0 0;
 }
 
+.logo-footer-img{
+    width: 10%;
+}
+
 .footer-logo-text {
     font-family: 'Poppins', sans-serif;
     font-weight: 800;
